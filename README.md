@@ -36,10 +36,6 @@ API key:
 - chaos, securitytrails, shodan, virustotal, leakix, fullhunt,
   rapiddns, whoisxmlapi, binaryedge, censys
 
-## Roadmap
-- **Part II (Phase 2)**: wildcard detection, brute‑force, permutations, DNS validation
-- **Part III+**: enrichment, probing, scanning, reporting
-- Final merge → **BL4CK-5C0PEZ M4X (v7.0)**
 
 ## Install
 ```bash
